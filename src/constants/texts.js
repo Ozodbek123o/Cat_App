@@ -1,0 +1,17 @@
+export const TEXTS = {
+	title: '🐾 Cat App',
+	subtitle: 'Discover cats, rate them, and build your own vibe ✨',
+	loading: 'Loading cat...',
+	noCat: 'No cat found',
+	like: '👍 Like',
+	dislike: '👎 Dislike',
+	next: '⏭ Next Cat',
+	likedTitle: 'Liked Cats',
+	dislikedTitle: 'Disliked Cats',
+	noLiked: 'No liked cats yet',
+	noDisliked: 'No disliked cats yet',
+	clearLikes: 'Clear Likes',
+	clearDislikes: 'Clear Dislikes',
+	items: 'items',
+	error: 'Something went wrong',
+}
